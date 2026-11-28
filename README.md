@@ -2,7 +2,9 @@
 
 Önem sırası ve deadline odaklı; günlük, haftalık ve aylık görevleri yönetmek, sınırlarını zorlamak ve yüksek performans yakalamak isteyenler için tasarlanmış minimalist ve modern web uygulaması.
 
-![APEX Preview](https://raw.githubusercontent.com/gokcedofficial-droid/apex-todo/main/preview.png)
+### 🌐 [🚀 Canlı Uygulamayı Açmak İçin Buraya Tıkla](https://gokcedofficial-droid.github.io/apex-todo/)
+
+---
 
 ## ⚡ Özellikler
 
@@ -30,4 +32,4 @@
 
 Uygulama sıfır bağımlılıkla modern web mimarisinde geliştirilmiştir.
 - `index.html` dosyasını tarayıcınızda çift tıklayarak doğrudan açabilirsiniz.
-- GitHub Pages veya Netlify / Vercel üzerinden tek tıkla canlıya alabilirsiniz.
+- [GitHub Pages Canlı Linki](https://gokcedofficial-droid.github.io/apex-todo/) üzerinden 7/24 kesintisiz kullanabilirsiniz.
