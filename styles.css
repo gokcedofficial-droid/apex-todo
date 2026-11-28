@@ -1,0 +1,209 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg-deep: #08090c;
+  --bg-surface: #0f1116;
+  --bg-elevated: #151820;
+  --bg-hover: #1b1f29;
+  --border-subtle: #1e222c;
+  --border-focus: #313746;
+  --text-main: #f8fafc;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+  --ice-accent: #93c5fd;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-mono-tech {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Ferah kart */
+.linear-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.linear-card:hover {
+  background-color: var(--bg-elevated);
+  border-color: var(--border-focus);
+}
+
+/* Hızlı ekleme input */
+.quick-add-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-main);
+  font-size: 0.95rem;
+}
+
+.quick-add-input::placeholder {
+  color: #555e70;
+}
+
+/* Ergonomik checkbox */
+.linear-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 21px;
+  height: 21px;
+  border-radius: 6px;
+  border: 1.5px solid #333a48;
+  background-color: #11141b;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.16s ease;
+  flex-shrink: 0;
+}
+
+.linear-checkbox:hover {
+  border-color: #60a5fa;
+  background-color: #171c26;
+}
+
+.linear-checkbox:checked {
+  background-color: #2563eb;
+  border-color: #3b82f6;
+}
+
+.linear-checkbox:checked::after {
+  content: "";
+  width: 5px;
+  height: 9.5px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translate(-0.5px, -0.5px);
+}
+
+/* Öncelik Noktaları */
+.p-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  flex-shrink: 0;
+}
+.p-dot-critical { background-color: #ef4444; }
+.p-dot-high { background-color: #f59e0b; }
+.p-dot-medium { background-color: #60a5fa; }
+.p-dot-low { background-color: #64748b; }
+
+/* ==========================================
+   İNTERAKTİF TAKVİM BİLEŞENİ
+   ========================================== */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.calendar-cell {
+  aspect-ratio: 1 / 1;
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.calendar-cell:hover:not(.empty-cell) {
+  background-color: #191d27;
+  border-color: #2a3140;
+}
+
+.calendar-cell.selected-day {
+  background-color: #1b2333 !important;
+  border-color: #3b82f6 !important;
+  color: #ffffff;
+}
+
+.calendar-cell.today-cell {
+  border-color: rgba(96, 165, 250, 0.4);
+}
+
+.calendar-cell.today-cell::after {
+  content: "";
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #60a5fa;
+}
+
+.calendar-cell.has-tasks .day-number {
+  font-weight: 700;
+}
+
+.calendar-cell.other-month {
+  opacity: 0.25;
+}
+
+.day-activity-bar {
+  display: flex;
+  gap: 2px;
+  margin-top: 3px;
+  height: 4px;
+  align-items: center;
+}
+
+.activity-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+.activity-dot-done { background-color: #3b82f6; }
+.activity-dot-pending { background-color: #f59e0b; }
+.activity-dot-critical { background-color: #ef4444; }
+
+/* Custom Date Picker */
+input[type="datetime-local"] {
+  color-scheme: dark;
+}
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  opacity: 0.7;
+  cursor: pointer;
+}
+input[type="datetime-local"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: #232834;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #363d4f;
+}
