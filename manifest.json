@@ -1,0 +1,9 @@
+{
+  "name": "APEX — Hedef & Disiplin Sistemi",
+  "short_name": "APEX",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05070B",
+  "theme_color": "#00D4FF",
+  "description": "Önem sırası ve deadline odaklı, günlük, haftalık ve aylık yüksek performans görev sistemi."
+}
